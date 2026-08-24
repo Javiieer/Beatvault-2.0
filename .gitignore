@@ -1,0 +1,12 @@
+out/
+build/
+*.user
+.qt/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.autosave
+*.bak
+.DS_Store
+Thumbs.db
