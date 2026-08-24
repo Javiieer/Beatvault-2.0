@@ -1,0 +1,13 @@
+/out/
+/build/
+*.log
+*.user
+*.qtc.user
+*.obj
+*.o
+*.so
+*.dll
+*.dylib
+*.a
+*.exe
+CMakeUserPresets.json

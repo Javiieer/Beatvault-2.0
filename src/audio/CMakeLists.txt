@@ -1,0 +1,4 @@
+add_library(beatvault_audio INTERFACE)
+
+target_include_directories(beatvault_audio INTERFACE ${CMAKE_CURRENT_SOURCE_DIR}/include)
+target_link_libraries(beatvault_audio INTERFACE beatvault_core)
