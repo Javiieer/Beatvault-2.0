@@ -1,0 +1,1 @@
+add_library(beatvault_ui_models INTERFACE)

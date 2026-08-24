@@ -1,0 +1,4 @@
+add_library(beatvault_metadata INTERFACE)
+
+target_include_directories(beatvault_metadata INTERFACE ${CMAKE_CURRENT_SOURCE_DIR}/include)
+target_link_libraries(beatvault_metadata INTERFACE beatvault_core)
