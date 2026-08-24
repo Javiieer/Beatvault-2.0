@@ -1,0 +1,47 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "debug",
+      "displayName": "Debug",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/out/build/debug",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "BEATVAULT_BUILD_APP": "ON",
+        "BEATVAULT_BUILD_TESTS": "ON"
+      }
+    },
+    {
+      "name": "release",
+      "displayName": "Release",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/out/build/release",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "BEATVAULT_BUILD_APP": "ON",
+        "BEATVAULT_BUILD_TESTS": "OFF"
+      }
+    },
+    {
+      "name": "core-only",
+      "displayName": "Core Only (no Qt)",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/out/build/core-only",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "BEATVAULT_BUILD_APP": "OFF",
+        "BEATVAULT_BUILD_TESTS": "ON"
+      }
+    }
+  ],
+  "buildPresets": [
+    { "name": "debug",     "configurePreset": "debug"     },
+    { "name": "release",   "configurePreset": "release"   },
+    { "name": "core-only", "configurePreset": "core-only" }
+  ],
+  "testPresets": [
+    { "name": "debug",     "configurePreset": "debug",     "output": { "verbosity": "verbose" } },
+    { "name": "core-only", "configurePreset": "core-only", "output": { "verbosity": "verbose" } }
+  ]
+}
